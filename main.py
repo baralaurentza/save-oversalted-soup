@@ -9,3 +9,4 @@ Why it works: dilution is the only real fix; new unsalted bulk spreads the same 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
     f.write(TEXT)
+# Revision: dilute first, then rebalance acid and fat.
